@@ -9,9 +9,9 @@ Made by a player. It isn't made by Blizzard or connected with them.
 ## Start
 
 1. Open the downloaded file. Windows warns about an unknown publisher, because the file isn't signed with a paid certificate: **More info**, then **Run anyway**.
-2. Pick your build, and do the two things it asks for: one file in Diablo's folder, and two settings under Accessibility. Then start Diablo again.
+2. Pick your build and its version, and do the two things it asks for: one file in Diablo's folder, and two settings under Accessibility. Then start Diablo again.
 3. Open your stash and point at every item with an outline, tab by tab.
-4. Point at anything you wear or own, and a panel beside it says what to do. The skull under your character opens the menu.
+4. Point at anything you wear or own, and a panel beside it says what to do. A red triangle on an item means it costs you a lot of damage or toughness. The skull under your character opens the menu.
 
 Diablo has to be in English and in Windowed (Fullscreen) mode. It was made on a screen of 2560 x 1600. 1920 x 1080 has been tried by one player, other sizes by nobody yet.
 
