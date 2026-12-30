@@ -25,6 +25,8 @@ They come by themselves while you aren't in the game. If you can't wait: **Updat
 
 It looks at the game's window and listens to the text Diablo gives to screen readers. It doesn't read the game's memory, and it never sells, drops, moves or equips anything.
 
+To find its own mistakes it keeps a log and a record of your last 30 visits to the stash in `%LOCALAPPDATA%\d4reforge`: which slots were filled, where the pointer was and what Diablo read out. No pictures, and none of it leaves your PC.
+
 **Auto Mode and marking items are off until you turn them on.** They move your mouse, click your stash tabs and press a key. That's against Blizzard's rules: your account could be suspended or closed for using them.
 
 ## Remove it
