@@ -19,7 +19,7 @@ While D4Reforge runs, Diablo stays quiet. When it doesn't, Diablo reads its menu
 
 ## Updates
 
-They come by themselves while you aren't in the game. If you can't wait: **Update** in the menu, or right-click the skull next to the Windows clock and **Check for Updates**. That's the only thing D4Reforge uses the internet for, and it sends nothing about you or your items.
+They come by themselves while you aren't in the game. If you can't wait: **Update** in the menu, or right-click the cube next to the Windows clock and **Check for Updates**. That's the only thing D4Reforge uses the internet for, and it sends nothing about you or your items.
 
 ## What it does to your game
 
@@ -33,6 +33,6 @@ Uninstall it in Windows' settings, under Apps. Your items stay in `%LOCALAPPDATA
 
 ## Other people's work in it
 
-Python, Qt and PySide6 (LGPL), OpenCV, NumPy, windows-capture, Velopack, NVDA's controller client (LGPL 2.1), and the fonts PT Serif and Cinzel (OFL). Their licences are in the program's folder, `%LOCALAPPDATA%\D4ReforgeApp\current`. The guides that come with it follow [Mobalytics](https://mobalytics.gg/diablo-4) and [Maxroll](https://maxroll.gg/d4), and each one names its page.
+Python, Qt and PySide6 (LGPL), OpenCV, NumPy, windows-capture, Velopack, NVDA's controller client (LGPL 2.1), and the fonts PT Serif and Cinzel (OFL). The icon is the Horadric Cube of Diablo II, which is Blizzard's picture. Their licences are in the program's folder, `%LOCALAPPDATA%\D4ReforgeApp\current`. The guides that come with it follow [Mobalytics](https://mobalytics.gg/diablo-4) and [Maxroll](https://maxroll.gg/d4), and each one names its page.
 
 Diablo IV is a trademark of Blizzard Entertainment.
