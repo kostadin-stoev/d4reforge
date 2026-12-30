@@ -11,9 +11,9 @@ Made by a player. It isn't made by Blizzard or connected with them.
 1. Open the downloaded file. Windows warns about an unknown publisher, because the file isn't signed with a paid certificate: **More info**, then **Run anyway**.
 2. Pick your build and its version, and do the two things it asks for: one file in Diablo's folder, and two settings under Accessibility. Then start Diablo again.
 3. Open your stash and point at every item with an outline, tab by tab.
-4. Point at anything you wear or own, and a panel beside it says what to do. A red triangle on an item means it costs you a lot of damage or toughness. The skull under your character opens the menu.
+4. Point at anything you wear or own, and a panel beside it says what to do. A red triangle on an item means it costs you a lot of damage or toughness. The **D4Reforge** button under your character opens the menu.
 
-Diablo has to be in English and in Windowed (Fullscreen) mode. It was made on a screen of 2560 x 1600. 1920 x 1080 has been tried by one player, other sizes by nobody yet.
+Diablo has to be in English and in Windowed (Fullscreen) mode, with Font Scale on Medium. Any wide screen from 1280 x 720 to 4K should work, also 21:9, at any Windows scaling. Only 2560 x 1600 and 1920 x 1080 were really played on: the other sizes were checked on pictures redrawn for them. A screen that isn't wide (4:3, 5:4) or is wider than 21:9 is refused, and the tool says so.
 
 While D4Reforge runs, Diablo stays quiet. When it doesn't, Diablo reads its menus out loud: turn **Use Screen Reader** off if you play without it.
 
@@ -33,6 +33,6 @@ Uninstall it in Windows' settings, under Apps. Your items stay in `%LOCALAPPDATA
 
 ## Other people's work in it
 
-Python, Qt and PySide6 (LGPL), OpenCV, NumPy, RapidFuzz, windows-capture, Velopack, NVDA's controller client (LGPL 2.1), and the fonts PT Serif and Cinzel (OFL). Their licences are in the program's folder, `%LOCALAPPDATA%\D4ReforgeApp\current`. The guides that come with it follow [Mobalytics](https://mobalytics.gg/diablo-4) and [Maxroll](https://maxroll.gg/d4), and each one names its page.
+Python, Qt and PySide6 (LGPL), OpenCV, NumPy, windows-capture, Velopack, NVDA's controller client (LGPL 2.1), and the fonts PT Serif and Cinzel (OFL). Their licences are in the program's folder, `%LOCALAPPDATA%\D4ReforgeApp\current`. The guides that come with it follow [Mobalytics](https://mobalytics.gg/diablo-4) and [Maxroll](https://maxroll.gg/d4), and each one names its page.
 
 Diablo IV is a trademark of Blizzard Entertainment.
