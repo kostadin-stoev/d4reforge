@@ -13,6 +13,10 @@ Made by a player. It isn't made by Blizzard or connected with them.
 3. Open your stash and point at every item with an outline, tab by tab.
 4. Point at anything you wear or own, and a panel beside it says what to do. A red triangle on an item means it costs you a lot of damage or toughness. The **D4Reforge** button under your character opens the menu.
 
+A piece you crafted on looks the same as before, so point at it once more and the advice follows. To have everything you carry and wear read again, open your inventory and click **Scan** in the menu. With Auto Mode on, the tool points at those slots itself.
+
+At a craftsman, point at the piece you are working on: a card at the top of the screen says what to change and what to stop at. You can drag it out of the way.
+
 Diablo has to be in English and in Windowed (Fullscreen) mode, with Font Scale on Medium. Any wide screen from 1280 x 720 to 4K should work, also 21:9, at any Windows scaling. Only 2560 x 1600 and 1920 x 1080 were really played on: the other sizes were checked on pictures redrawn for them. A screen that isn't wide (4:3, 5:4) or is wider than 21:9 is refused, and the tool says so.
 
 While D4Reforge runs, Diablo stays quiet. When it doesn't, Diablo reads its menus out loud: turn **Use Screen Reader** off if you play without it.
